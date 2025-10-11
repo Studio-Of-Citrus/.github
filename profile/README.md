@@ -1,5 +1,5 @@
-## Hi there 👋
-## We're Studio Citrus!
+## Hi there! We're Studio Citrus! 👋
+We're a student founded indie game studio, currently working on our debut game Hobo Wizard Adventures!
 <!--
 
 **Here are some ideas to get you started:**
